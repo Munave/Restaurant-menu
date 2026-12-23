@@ -1,0 +1,3 @@
+Burger=200
+Pizza=350
+Pasta=250
